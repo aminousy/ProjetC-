@@ -1,0 +1,11 @@
+D:\C#\ProjetWinForm\WindowsFormsApp1Project\WindowsFormsApp1Project\bin\Debug\WindowsFormsApp1Project.exe.config
+D:\C#\ProjetWinForm\WindowsFormsApp1Project\WindowsFormsApp1Project\bin\Debug\WindowsFormsApp1Project.exe
+D:\C#\ProjetWinForm\WindowsFormsApp1Project\WindowsFormsApp1Project\bin\Debug\WindowsFormsApp1Project.pdb
+D:\C#\ProjetWinForm\WindowsFormsApp1Project\WindowsFormsApp1Project\obj\Debug\WindowsFormsApp1Project.csproj.AssemblyReference.cache
+D:\C#\ProjetWinForm\WindowsFormsApp1Project\WindowsFormsApp1Project\obj\Debug\WindowsFormsApp1Project.Form1.resources
+D:\C#\ProjetWinForm\WindowsFormsApp1Project\WindowsFormsApp1Project\obj\Debug\WindowsFormsApp1Project.Properties.Resources.resources
+D:\C#\ProjetWinForm\WindowsFormsApp1Project\WindowsFormsApp1Project\obj\Debug\WindowsFormsApp1Project.csproj.GenerateResource.cache
+D:\C#\ProjetWinForm\WindowsFormsApp1Project\WindowsFormsApp1Project\obj\Debug\WindowsFormsApp1Project.csproj.CoreCompileInputs.cache
+D:\C#\ProjetWinForm\WindowsFormsApp1Project\WindowsFormsApp1Project\obj\Debug\WindowsFormsApp1Project.exe
+D:\C#\ProjetWinForm\WindowsFormsApp1Project\WindowsFormsApp1Project\obj\Debug\WindowsFormsApp1Project.pdb
+D:\C#\ProjetWinForm\WindowsFormsApp1Project\WindowsFormsApp1Project\obj\Debug\WindowsFormsApp1Project.exe.config
